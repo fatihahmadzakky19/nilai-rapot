@@ -4,5 +4,6 @@ __pycache__/
 *$py.class
 .Python
 data/backups/
+data/nilai.json
 .DS_Store
 Thumbs.db
