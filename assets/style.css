@@ -1,0 +1,394 @@
+/* Raport Tracker - Modern Minimalist Academic Dashboard */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --primary-blue: #356AE6;
+    --secondary-blue: #5B8DEF;
+    --accent-green: #22A06B;
+    --bg-main: #F7F9FC;
+    --bg-card: #FFFFFF;
+    --bg-sidebar: #FFFFFF;
+    --text-primary: #111827;
+    --text-secondary: #4B5563;
+    --text-muted: #6B7280;
+    --border-subtle: #E5E7EB;
+    --status-good: #16A36A;
+    --status-good-bg: #ECFDF5;
+    --status-avg: #E6A23C;
+    --status-avg-bg: #FFFBEB;
+    --status-poor: #E05252;
+    --status-poor-bg: #FEF2F2;
+    --status-neutral: #6B7280;
+    --status-neutral-bg: #F3F4F6;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--text-primary);
+}
+
+/* Main App Background */
+.stApp {
+    background-color: var(--bg-main);
+}
+
+/* Main container spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1240px;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: var(--bg-sidebar);
+    border-right: 1px solid var(--border-subtle);
+}
+
+section[data-testid="stSidebar"] .block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.25rem 0.25rem 1rem 0.25rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.sidebar-brand-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.2;
+    margin: 0;
+}
+
+.sidebar-brand-sub {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* Prevent stale element ghosting/duplication during page transitions */
+[data-stale="true"] {
+    display: none !important;
+}
+
+/* Sidebar Button Navigation */
+section[data-testid="stSidebar"] .stButton > button {
+    justify-content: flex-start;
+    text-align: left;
+    border-radius: 10px;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.92rem;
+    box-shadow: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="secondary"] {
+    background-color: transparent;
+    border: 1px solid transparent;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="secondary"]:hover {
+    background-color: #F3F6FC;
+    border-color: transparent;
+    color: var(--text-primary);
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
+    background-color: #EEF3FD;
+    border: 1px solid #D6E2FB;
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+section[data-testid="stSidebar"] .stButton > button[kind="primary"]:hover {
+    background-color: #E4ECFC;
+    border-color: #C7D7F9;
+    color: var(--primary-blue);
+}
+
+.sidebar-footer {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-subtle);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* Page Header */
+.page-header {
+    margin-bottom: 1.5rem;
+}
+
+.page-title {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0 0 0.25rem 0;
+    letter-spacing: -0.015em;
+}
+
+.page-subtitle {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* Metric / Summary Cards */
+.metric-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    height: 100%;
+}
+
+.metric-card:hover {
+    border-color: #D1D5DB;
+    box-shadow: 0 2px 6px rgba(16, 24, 40, 0.06);
+}
+
+.metric-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.6rem;
+}
+
+.metric-label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.metric-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: #EEF3FD;
+    color: var(--primary-blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.metric-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.15;
+    margin: 0 0 0.35rem 0;
+    letter-spacing: -0.02em;
+}
+
+.metric-context {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Generic Section Card */
+.section-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 1.25rem 1.35rem;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+    margin-bottom: 1.25rem;
+}
+
+.section-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0 0 0.25rem 0;
+}
+
+.section-desc {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin: 0 0 1rem 0;
+}
+
+/* Highlight Item Card */
+.highlight-item {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.highlight-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.highlight-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.highlight-sub {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--primary-blue);
+    margin-top: 0.15rem;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.status-bagus {
+    background-color: var(--status-good-bg);
+    color: var(--status-good);
+}
+
+.status-sedang {
+    background-color: var(--status-avg-bg);
+    color: var(--status-avg);
+}
+
+.status-jelek {
+    background-color: var(--status-poor-bg);
+    color: var(--status-poor);
+}
+
+.status-neutral {
+    background-color: var(--status-neutral-bg);
+    color: var(--status-neutral);
+}
+
+/* Clean HTML Table Styling */
+.clean-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    background-color: var(--bg-card);
+}
+
+table.clean-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+}
+
+table.clean-table th {
+    background-color: #F9FAFB;
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    padding: 0.75rem 0.9rem;
+    border-bottom: 1px solid var(--border-subtle);
+    text-align: left;
+    white-space: nowrap;
+}
+
+table.clean-table td {
+    padding: 0.72rem 0.9rem;
+    border-bottom: 1px solid #F3F4F6;
+    color: var(--text-primary);
+    vertical-align: middle;
+}
+
+table.clean-table.compact td,
+table.clean-table.compact th {
+    padding: 0.48rem 0.7rem;
+    font-size: 0.82rem;
+}
+
+table.clean-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table.clean-table tbody tr:hover {
+    background-color: #F9FAFB;
+}
+
+table.clean-table .num-col {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Buttons */
+.stButton > button[kind="primary"] {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: #2957C8;
+    border-color: #2957C8;
+}
+
+.stButton > button[kind="secondary"] {
+    border-radius: 8px;
+    border-color: var(--border-subtle);
+    font-weight: 500;
+}
+
+/* Empty State */
+.empty-state {
+    background-color: var(--bg-card);
+    border: 1px dashed #D1D5DB;
+    border-radius: 12px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.empty-state-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.35rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .block-container {
+        padding-top: 1.25rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .metric-value {
+        font-size: 1.45rem;
+    }
+    .page-title {
+        font-size: 1.35rem;
+    }
+}

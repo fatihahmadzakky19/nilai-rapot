@@ -1,0 +1,14 @@
+{
+  "app_name": "Raport Tracker",
+  "thresholds": {
+    "bagus": 85,
+    "sedang": 80
+  },
+  "display_preferences": {
+    "decimal_places": 2,
+    "show_chart_values": true,
+    "show_backup_reminder": true,
+    "compact_tables": false
+  },
+  "subject_aliases": {}
+}

@@ -1,0 +1,77 @@
+{
+  "kelas_10": {
+    "semester_1": {
+      "Bahasa Indonesia": 84,
+      "Bahasa Inggris": 80,
+      "Bahasa Jawa": 80,
+      "Matematika": 85,
+      "Sejarah": 85,
+      "Seni Musik": 82,
+      "IPAS": 87,
+      "PJOK": 90,
+      "PPKN": 81,
+      "PAI": 87,
+      "Informatika": 83,
+      "DPPLG": 87
+    },
+    "semester_2": {
+      "Bahasa Indonesia": 83,
+      "Bahasa Inggris": 85,
+      "Bahasa Jawa": 82,
+      "Matematika": 84,
+      "Sejarah": 89,
+      "Seni Musik": 86,
+      "IPAS": 87,
+      "PJOK": 82,
+      "PPKN": 82,
+      "PAI": 83,
+      "Informatika": 93,
+      "DPPLG": 94
+    }
+  },
+  "kelas_11": {
+    "semester_1": {
+      "Bahasa Indonesia": 93,
+      "Bahasa Jepang": 89,
+      "Bahasa Inggris": 87,
+      "Bahasa Jawa": 87,
+      "Matematika": 86,
+      "Sejarah": 91,
+      "PJOK": 89,
+      "PPKN": 83,
+      "PAI": 87,
+      "KIK": 93,
+      "Pengembangan Gim": 90,
+      "RPL": 88
+    },
+    "semester_2": {
+      "Bahasa Indonesia": 94,
+      "Bahasa Jepang": 87,
+      "Bahasa Inggris": 86,
+      "Bahasa Jawa": 88,
+      "Matematika": 89,
+      "Sejarah": 91,
+      "PJOK": 91,
+      "PPKN": 84,
+      "PAI": 90,
+      "KIK": 95,
+      "Pengembangan Gim": 90,
+      "RPL": 96
+    }
+  },
+  "kelas_12": {
+    "semester_1": {
+      "Bahasa Indonesia": 94,
+      "Bahasa Inggris": 86,
+      "Bahasa Jawa": 90,
+      "PPKN": 87,
+      "KIK": 93,
+      "PAI": 90,
+      "Matematika": 94,
+      "Pengembangan Gim": 92,
+      "RPL": 91,
+      "Matematika Lanjut": 88
+    },
+    "semester_2": {}
+  }
+}
